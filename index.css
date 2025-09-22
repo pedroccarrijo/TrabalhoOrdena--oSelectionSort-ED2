@@ -1,0 +1,126 @@
+/* body geral */
+body {
+    display: flex;               
+    justify-content: center;     
+    align-items: center; 
+    flex-direction: column;        
+    gap: 50px;
+    margin: 20px;           
+}
+
+#formulario-cadastro{  
+    display: flex;
+    flex-direction: column;
+    text-align: center;  
+    gap: 20px;
+    background-color: rgb(170, 170, 170);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+#formulario-cadastro input, select, button{  
+    border-radius: 12px;
+    border: none;
+    padding: 8px;
+    width: 100%;   
+    box-sizing: border-box; 
+}
+#cadastrar button{
+    cursor: pointer;
+    background-color: black;
+    color: white;
+}
+
+
+/* section relatorios */
+.relatorios{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+    background-color: rgb(170, 170, 170);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.botoes-relatorio{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.relatorios button{
+    border-radius: 12px;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.relatorios button:hover{
+    transition: 0.4s ease;
+    background-color: black;
+    color: white;
+
+}
+
+/* fontes */
+#formulario-cadastro h2, label, input, select,
+.relatorios h2, button{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 18px;
+}
+
+/* modal dos relatorios */
+.modal {
+    display: none;
+    position: fixed; 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%;
+    background: rgba(0,0,0,0.1); 
+    justify-content: center; 
+    align-items: center; 
+    z-index: 10;
+}
+.conteiner-modal {
+    background-color: rgb(170, 170, 170); 
+    border-radius: 12px; 
+    max-width: 600px;
+    width: 90%;
+    height: 65%;
+    padding: 10px 20px;
+    overflow: hidden;
+}
+
+.conteiner-modal h2{
+    text-align: center;
+    padding: 10px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.botao-fechar-modal {
+    float: right; 
+    font-size: 40px; 
+    cursor: pointer; 
+    font-weight: 800;
+  
+}
+#lista-alunos-nome, #lista-alunos-ra, #lista-alunos-resultado{
+    background-color: white;
+    width: 100%;
+    height: 70%;
+    padding: 10px;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+    border-radius: 12px;
+    white-space: pre-line; 
+    overflow-y: auto; 
+      
+}
+
+.linha-div{
+    display: inline-block;
+    width: 100px;
+    height: 2px;
+    background-color: black;
+}
